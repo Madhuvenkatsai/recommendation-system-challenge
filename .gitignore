@@ -1,6 +1,4 @@
 # Environment and secrets
-.env
-.env.*
 !.env.example
 
 # Python
@@ -27,3 +25,4 @@ frontend/dist/
 *.generated.json
 *.generated.jsonl
 *.generated.sql
+config.bat
